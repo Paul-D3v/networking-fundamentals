@@ -1,7 +1,7 @@
 # Networking Fundamentals Assignment
 
 **Course:** Cloud Computing  
-**Student:** [Your Name]  
+**Student:** Paul UMeh 
 **Date:** March 2026
 
 ---
@@ -271,7 +271,7 @@ Understanding these concepts provides a solid foundation for working with modern
 
 ---
 
-**GitHub Repository**: https://github.com/YOUR-USERNAME/networking-fundamentals
+**GitHub Repository**: https://github.com/Paul-D3v/networking-fundamentals
 
 ---
 
